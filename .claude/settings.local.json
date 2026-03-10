@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install -q pandas matplotlib openpyxl)",
+      "Bash(python main.py)"
+    ]
+  }
+}
